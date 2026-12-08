@@ -1,0 +1,24 @@
+function checkQuiz(){
+
+let score = 0;
+
+score += Number(
+document.querySelector('input[name="q1"]:checked')?.value || 0
+);
+
+score += Number(
+document.querySelector('input[name="q2"]:checked')?.value || 0
+);
+
+score += Number(
+document.querySelector('input[name="q3"]:checked')?.value || 0
+);
+
+if(score >= 3){
+window.location.href = "certificate.html";
+}
+else{
+document.getElementById('result').innerHTML =
+"Ваш результат: " + score + " із 3. Спробуйте ще раз.";
+}
+}
